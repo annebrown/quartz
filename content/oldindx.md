@@ -1,5 +1,5 @@
 ---
-title: Frontmatter
+title: Quartz Obsidian Vault
 tags:
   - plugin/transformer
 ---
